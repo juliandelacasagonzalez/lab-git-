@@ -1,0 +1,10 @@
+diff --git a/ejemplo.txt b/ejemplo.txt
+index 662a9ae..d167e10 100644
+--- a/ejemplo.txt
++++ b/ejemplo.txt
+@@ -1,3 +1,5 @@
+ * Este es un archivo de ejemplo.
+ *
+ * Estas tres pirmeras líneas estaban escritas inicialmente.
++*
++* Esta es la copia local.
